@@ -1,83 +1,131 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <title>Моя стильная визитка</title>
-    <style>
-       
-
-        /* 2. Стили для центральной карточки */
-        .card {
-            background: green;
-            padding: 40px;
-            border-radius: 20px; /* Скругленные углы */
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* Тень для объема */
-            text-align: center;
-            max-width: 350px;
-            transition: transform 0.5s ease; /* Анимация при наведении */
-        }
-
-        .card:hover {
-            transform: translateY(-10px); /* Карточка приподнимается */
-        }
-
-        /* 3. Стили для фото (круглое изображение) */
-        .profile-img {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%; /* Делаем круглым */
-            object-fit: cover;
-            border: 4px solid #764ba2;
-            margin-bottom: 20px;
-        }
-
-        /* 4. Кнопка */
-        .btn {
-            background-color: #764ba2;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 25px;
-            text-decoration: none;
-            font-weight: bold;
-            display: inline-block;
-            margin-top: 20px;
-            cursor: pointer;
-        }
-
-        .btn:hover {
-            background-color: #764ba2;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OkamiToys – zabawki do ściskania</title>
+  <meta name="description" content="OkamiToys: wazelinowy gniotek w kształcie rolki papieru toaletowego, 9 cm. Zobacz zdjęcia i szczegóły.">
+  <meta name="theme-color" content="#5fd6d0">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-Montserrat
-Open Sans
-<link rel="stylesheet" href="style.css">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <body>
-<script>
-  
-</script>
-    <div class="card">
-        <img src="Снимок экрана 2025-11-02 095713.png" class="profile-img">
-        <h1>Serhii Molchanov</h1>
-        <p>Начинающий веб-разработчик и сорванец. Изучаю магию CSS и строю будущее в вебе.</p>
-        <a href="#" class="btn" onclick="alert('Скоро здесь будет ссылка на Telegram!')">Связаться со мной</a>
+<div class="hero band">
+  <header class="wrap">
+    <a class="logo" href="./">OkamiToys</a>
+    <nav aria-label="Menu">
+      <a href="#zabawki">Zabawki</a>
+      <a href="#zabawa">Zabawa</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+  <div class="intro wrap">
+    <div>
+      <h1>Zabawki, które aż chce się ścisnąć</h1>
+      <p>Poznaj gniotka, który udaje rolkę papieru. Naciśnij wilczka i zobacz, jak go ugniata.</p>
+      <a class="btn" href="#zabawki">Zobacz gniotka</a>
     </div>
-<hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+    <button id="wolf" type="button" aria-label="Wilczek ściska gniotka. Naciśnij i przytrzymaj.">
+      <svg viewBox="0 0 600 600" aria-hidden="true">
+        <defs>
+          <clipPath id="ch"><path id="hd" d="M300 78C352 78 392 96 420 128C446 158 458 196 462 236L500 268L466 280L486 318L444 318C414 366 362 392 300 392C238 392 186 366 156 318L114 318L134 280L100 268L138 236C142 196 154 158 180 128C208 96 248 78 300 78Z"/></clipPath>
+          <clipPath id="cr"><path id="rl" d="M196 420V640H404V420Z"/></clipPath>
+        </defs>
+        <!-- хвост и туловище -->
+        <path d="M440 600C520 590 570 520 548 420C540 384 556 356 578 342C500 330 452 380 456 450C458 500 440 540 420 560Z" fill="#565079"/>
+        <path d="M578 342C540 336 508 346 486 368C510 372 516 392 540 394C545 372 560 352 578 342Z" fill="#fff6ea"/>
+        <path d="M130 600C126 470 190 350 300 350C410 350 474 470 470 600Z" fill="#6d6791"/>
+        <path d="M360 362C430 396 474 490 470 600H400C420 500 400 420 360 362Z" fill="#565079"/>
+        <path d="M212 600C212 480 240 390 300 390C360 390 388 480 388 600Z" fill="#fff6ea"/>
+        <g class="head">
+          <!-- уши -->
+          <path d="M156 186C130 120 128 60 148 14C200 34 240 66 262 112Z" fill="#6d6791"/>
+          <path d="M172 150C158 110 156 76 163 48C194 64 216 84 230 110Z" fill="#ff9dbb"/>
+          <path d="M444 186C470 120 472 60 452 14C400 34 360 66 338 112Z" fill="#565079"/>
+          <path d="M428 150C442 110 444 76 437 48C406 64 384 84 370 110Z" fill="#f07fa3"/>
+          <use href="#hd" fill="#6d6791"/>
+          <g clip-path="url(#ch)">
+            <path d="M390 60C440 150 440 300 340 400H520V60Z" fill="#565079"/>
+            <path d="M90 262C160 236 206 268 236 262C266 254 280 226 300 206C320 226 334 254 364 262C394 268 440 236 510 262V410H90Z" fill="#fff6ea"/>
+            <path d="M510 262C478 250 452 250 430 256C424 320 386 366 330 400H510Z" fill="#f0dfd0"/>
+            <path d="M300 78C288 108 288 136 300 166C312 136 312 108 300 78Z" fill="#8d87ad"/>
+          </g>
+          <ellipse cx="176" cy="304" rx="24" ry="14" fill="#ffb3c8"/><ellipse cx="424" cy="304" rx="24" ry="14" fill="#f5a0b9"/>
+          <g class="open">
+            <ellipse cx="222" cy="232" rx="21" ry="26" fill="#2c2447"/><ellipse cx="378" cy="232" rx="21" ry="26" fill="#2c2447"/>
+            <circle cx="215" cy="222" r="8" fill="#fff"/><circle cx="371" cy="222" r="8" fill="#fff"/>
+          </g>
+          <g class="shut" fill="none" stroke="#2c2447" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M200 218L236 234L200 250"/><path d="M400 218L364 234L400 250"/>
+          </g>
+          <path d="M272 278C284 270 316 270 328 278C330 298 314 310 300 312C286 310 270 298 272 278Z" fill="#2c2447"/>
+          <path d="M284 282C290 279 300 279 306 281" stroke="#8d87ad" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M258 324C266 346 296 346 300 316C304 346 334 346 342 324" fill="none" stroke="#2c2447" stroke-width="7" stroke-linecap="round"/>
+        </g>
+        <!-- гниоток -->
+        <g class="roll">
+          <use href="#rl" fill="#fff"/>
+          <g clip-path="url(#cr)">
+            <path d="M352 400C366 480 362 560 340 610H420V400Z" fill="#dcdcec"/>
+            <g fill="none" stroke="#b4b3cd" stroke-width="7" stroke-linecap="round" stroke-dasharray=".1 14">
+              <path d="M226 460C262 480 222 520 252 545C262 556 254 580 246 590"/><path d="M286 466C276 500 312 500 304 530"/><circle cx="312" cy="562" r="17"/><path d="M344 462C372 486 336 520 366 548C376 560 366 580 362 590"/>
+            </g>
+          </g>
+          <ellipse cx="300" cy="420" rx="104" ry="36" fill="#f6f6fc"/>
+          <g fill="none" stroke="#d3d3e4" stroke-width="3"><ellipse cx="300" cy="420" rx="88" ry="30"/><ellipse cx="300" cy="420" rx="72" ry="24.500"/><ellipse cx="300" cy="420" rx="57" ry="19"/></g>
+          <ellipse cx="300" cy="420" rx="42" ry="14" fill="#a9a8c4"/><path d="M258 420A42 14 0 0 1 342 420A42 9 0 0 0 258 420Z" fill="#85839f"/>
+        </g>
+        <!-- лапы -->
+        <g class="pawl"><path d="M134 600C126 520 146 470 190 472C230 474 240 500 236 524C232 552 204 560 200 600Z" fill="#7d77a2"/><path d="M196 494H226M200 514H232M196 534H226" stroke="#565079" stroke-width="6" stroke-linecap="round"/></g>
+        <g class="pawr"><path d="M466 600C474 520 454 470 410 472C370 474 360 500 364 524C368 552 396 560 400 600Z" fill="#625c86"/><path d="M404 494H374M400 514H368M404 534H374" stroke="#443e66" stroke-width="6" stroke-linecap="round"/></g>
+      </svg>
+    </button>
+  </div>
+</div>
 
-<form id="contactForm" style="text-align: left;">
-    <label style="font-size: 12px; font-weight: bold; display: block; margin-bottom: 5px;">Ваше имя</label>
-    <input type="text" placeholder="Serhii Molchanov" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box;">
+<main>
+  <section class="product band" id="zabawki">
+    <div class="wrap">
+      <div id="picker" hidden></div>
+      <div class="view">
+        <div>
+          <img id="photo" src="img/gniotek-w-dloni.webp" alt="Gniotek ściskany w dłoni" width="1200" height="1200">
+          <div id="thumbs"></div>
+        </div>
+        <div class="info">
+          <h2 id="name">Gniotek wazelinowy Papier Toaletowy</h2>
+          <p id="text"></p>
+          <dl id="facts"></dl>
+          <div id="price"></div>
+          <a class="btn" id="buy" href="#kontakt">Jak zamówić</a>
+          <p class="note">Zdjęcia na stronie są poglądowe i powstały z pomocą AI.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <label style="font-size: 12px; font-weight: bold; display: block; margin-bottom: 5px;">Ваш Email</label>
-    <input type="email" placeholder="example@mail.com" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box;">
+  <section class="play band" id="zabawa">
+    <div class="wrap">
+      <h2>Jeden gniotek, każdy chce spróbować</h2>
+      <div class="trio">
+        <figure><img src="img/chlopiec.webp" alt="Chłopiec przy stoliku z gniotkiem" width="1200" height="1200" loading="lazy"><figcaption>Przy biurku</figcaption></figure>
+        <figure><img src="img/dziewczynka.webp" alt="Dziewczynka trzyma gniotka na dłoniach" width="1200" height="1200" loading="lazy"><figcaption>W swoim pokoju</figcaption></figure>
+        <figure><img src="img/rodzina.webp" alt="Rodzice i dwoje dzieci przy stole z gniotkiem" width="1200" height="1200" loading="lazy"><figcaption>Razem z rodzicami</figcaption></figure>
+      </div>
+    </div>
+  </section>
+</main>
 
-    <label style="font-size: 12px; font-weight: bold; display: block; margin-bottom: 5px;">Сообщение</label>
-    <textarea placeholder="Привет! Как дела?" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px; height: 80px; box-sizing: border-box;"></textarea>
+<section class="order band" id="kontakt">
+  <div class="wrap">
+    <h2>Jak zamówić</h2>
+    <p id="contact-text">Kontakt i link do zakupu pojawią się tu wkrótce.</p>
+    <div id="contacts"></div>
+    <footer><span>OkamiToys</span><span id="company"></span></footer>
+  </div>
+</section>
 
-    <button type="submit" class="btn" style="width: 100%; margin-top: 15px;">Отправить сообщение</button>
-</form>
-
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
